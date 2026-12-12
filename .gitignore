@@ -1,0 +1,5 @@
+*.o
+main
+venv/
+.venv/
+__pycache__/
